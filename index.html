@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Sholat Masjid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="adzanAudio"
+       src="Adzan_Mekkah_Abdul_Aziz_Zahrani_256KBPS.webm"
+       preload="auto">
+</audio>
+
+<div class="container">
+
+    <div class="header">
+        <div class="masjid">
+            <h1>Masjid Al - Barkah</h1>
+            <p>Cileungsi, Jawa Barat.</p>
+        </div>
+
+        <div class="clock-box">
+            <div id="clock"></div>
+            <div class="date">
+                <span id="date"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero">
+        <div class="countdown">
+            37 Hari Menuju Bulan Suci Ramadhan
+        </div>
+    </div>
+
+    <div class="jadwal">
+        <div class="card"><span>Subuh</span><strong id="fajr">04:20</strong></div>
+        <div class="card"><span>Dhuha</span><strong id="sunrise">07:30</strong></div>
+        <div class="card"><span>Dzuhur</span><strong id="dhuhr">11:59</strong></div>
+        <div class="card"><span>Asar</span><strong id="asr">15:24</strong></div>
+        <div class="card"><span>Maghrib</span><strong id="maghrib">18:13</strong></div>
+        <div class="card"><span>Isya</span><strong id="isha">19:29</strong></div>
+    </div>
+
+    <marquee>
+        Kajian Hari Kamis — Persiapan Menyambut Bulan Suci Ramadhan.
+    </marquee>
+
+</div>
+
+
+<button id="soundBtn" onclick="enableSound()">
+    🔊 Aktifkan Suara Adzan
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
